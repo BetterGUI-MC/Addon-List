@@ -9,6 +9,7 @@ on:
       - master
 
 permissions:
+  actions: write
   contents: write
   pages: write
   id-token: write
@@ -44,6 +45,11 @@ jobs:
         uses: actions/upload-pages-artifact@v5
         with:
           path: staging
+
+      - name: Keep workflow enabled
+        run: gh api --method PUT "repos/${GITHUB_REPOSITORY}/actions/workflows/update.yml/enable" > /dev/null
+        env:
+          GH_TOKEN: ${{ github.token }}
 
   deploy:
     needs: build
