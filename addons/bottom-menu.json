@@ -1,0 +1,11 @@
+{
+  "name": "BottomMenu",
+  "description": "Menu in bottom inventory",
+  "author": [
+    "HSGamer"
+  ],
+  "code": "https://github.com/BetterGUI-MC/BottomMenu/",
+  "wiki": "https://bettergui-mc.github.io/Docs/addon/bottom-menu.html",
+  "type": "official",
+  "jenkins": "BottomMenu"
+}
